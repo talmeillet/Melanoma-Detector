@@ -8,7 +8,6 @@ The primary challenge addressed in this project is the **significant class imbal
 ### **Team**
 Final project in a Deep Learning course, B.Sc. in Digital Medical Technologies, HIT.
 * **Students:** Tal Meillet, Hodaya Yasayev Klenter, Ido Lazarovich, Maor Sharon
-* **Supervisor:** Dr. Revital Marbel
 
 ---
 
